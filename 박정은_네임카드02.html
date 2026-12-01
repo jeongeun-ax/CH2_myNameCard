@@ -46,7 +46,6 @@
         }
         
         .page > * {
-            background: #FFF3E3;
             padding: 1rem;
             border-radius: 10px;
         }
@@ -57,14 +56,15 @@
 <body>
     <div class="page">
         <header class="p-header">
-            <p><h5>Portfolio</h5></p>
+            <p><h5>Porfile</h5></p>
             <p><h1>박정은 (JeongEun Park)</h1></p>
             <div class="profile-body">
                 <p>프론트엔드에서 백엔드로 영역을 넓히는 개발자</p>
             </div>
         </header>
         
-        <profile><spand class="point">프로필</spand>
+        <profile class="colorbox">
+            <span class="point">프로필</span>
             <p><img src="images/me.jpeg" alt="박정은의 프로필 사진" width="100"></p>
             <p><b>이름</b>  박정은</p>
             <p><b>생일</b>  9999년 5월 15일</p>
@@ -74,26 +74,37 @@
         </profile>
 
 
-        <about><spand class="point">자기소개</spand>
-            <p>안녕하세요! 새로운 것을 배우는 걸 좋아하는 박정은입니다. 2년 동안 프론트엔드 개발자로 화면을 만들어왔는데,
+        <about class="whitebox"><span class="point">자기소개</span>
+            <p>안녕하세요! <br> 새로운 것을 배우는 걸 좋아하는 박정은입니다. 2년 동안 프론트엔드 개발자로 화면을 만들어왔는데,
                 데이터가 어떻게 저장되고 전달되는지 궁금해져서 백엔드 개발자로 전환하기 위해 이 과정에 오게 되었습니다. 
             </p>
         </about>
 
-        <pet><spand class="point">반려동물</spand>
+        <pet class="colorbox"><span class="point">반려동물</span>
             <p><img src="images/dog.jpg" alt="살인미소의 챱츄" width="100"></p>
             <p>우리집 천사 강아지, <b>찹츄(3살)</b></p>
             <p>집에 안들어오려고 해요. 하지만 집에 고구마가 있다고 하면 따라와요.</p>
         </pet>
 
 
-        <interest><spand class="point">관심사</spand>
+        <interest class="whitebox"><span class="point">관심사</span>
+            <li>REST API와 데이터베이스 설계</li>
+            <li>웹 성능 최적화</li>
         </interest>
 
-        <hobby><spand class="point">취미</spand>
+        <hobby class="colorbox"><span class="point">취미</span>
+            <p><b>주말 러닝</b></p>
+            <p>한강에서 5km를 달리며 하루를 정리합니다.</p>
+            <p><b>보드게임 모임</b></p>
+            <p>친구들과 한 달에 한 번 모여 보드게임을 합니다. 추천 게임 TOP 3:</p>
+            <ol type="1">
+                <li>카탄</li>
+                <li>스플렌더</li>
+                <li>티켓 투 라이드</li>
+            </ol>
         </hobby>
 
-        <contact><spand class="point">연락처</spand>
+        <contact class="whitebox"><span class="point">연락처</span>
             <div class="card-list">
                 <article class="work-card"><address>이메일 <a href="mailto:jeongeun_career@naver.com">jeongeun_career@naver.com</a></address></article>
                 <article class="work-card"><p>GtiHub <a href="https://github.com/jeongeun-ax" target="_blank">github.com/jeongeun-ax</a></p>
@@ -101,7 +112,6 @@
             </div>
         </contact>
 
-        <footer></footer>
     </div>
 </body>
 </html>
