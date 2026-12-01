@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <title>박정은 | 네임카드</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+        .page {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: auto repeat(2, 1fr);
+            grid-template-areas: 
+                "header header header"
+                "profile about pet"
+                "interest hobby contact";
+            min-height: 100dvh;
+            gap: 10px;
+        }
+
+        .p-header {
+            grid-area: header;
+        }
+
+        .p-profile {
+            grid-area: profile;
+        }
+
+        .p-about {
+            grid-area: about;
+        }
+        
+        .p-pet{
+            grid-area: pet;
+        }
+
+        .p-interest {
+            grid-area: interest;
+        }
+
+        .p-hobby {
+            grid-area: hobby;
+        }
+
+        .p-contact {
+            grid-area: contact;
+        }
+        
+        .page > * {
+            background: #FFF3E3;
+            padding: 1rem;
+            border-radius: 10px;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="page">
+        <header class="p-header">
+            <p><h5>Portfolio</h5></p>
+            <p><h1>박정은 (JeongEun Park)</h1></p>
+            <div class="profile-body">
+                <p>프론트엔드에서 백엔드로 영역을 넓히는 개발자</p>
+            </div>
+        </header>
+        
+        <profile><spand class="point">프로필</spand>
+            <p><img src="images/me.jpeg" alt="박정은의 프로필 사진" width="100"></p>
+            <p><b>이름</b>  박정은</p>
+            <p><b>생일</b>  9999년 5월 15일</p>
+            <p><b>MBTI</b>  ISFJ</p>
+            <p><b>지역</b>  서울시 관악구</p>
+            <p><b>목표</b>  백엔드 AX 개발자로 취업하기</p>
+        </profile>
+
+
+        <about><spand class="point">자기소개</spand>
+            <p>안녕하세요! 새로운 것을 배우는 걸 좋아하는 박정은입니다. 2년 동안 프론트엔드 개발자로 화면을 만들어왔는데,
+                데이터가 어떻게 저장되고 전달되는지 궁금해져서 백엔드 개발자로 전환하기 위해 이 과정에 오게 되었습니다. 
+            </p>
+        </about>
+
+        <pet><spand class="point">반려동물</spand>
+            <p><img src="images/dog.jpg" alt="살인미소의 챱츄" width="100"></p>
+            <p>우리집 천사 강아지, <b>찹츄(3살)</b></p>
+            <p>집에 안들어오려고 해요. 하지만 집에 고구마가 있다고 하면 따라와요.</p>
+        </pet>
+
+
+        <interest><spand class="point">관심사</spand>
+        </interest>
+
+        <hobby><spand class="point">취미</spand>
+        </hobby>
+
+        <contact><spand class="point">연락처</spand>
+            <div class="card-list">
+                <article class="work-card"><address>이메일 <a href="mailto:jeongeun_career@naver.com">jeongeun_career@naver.com</a></address></article>
+                <article class="work-card"><p>GtiHub <a href="https://github.com/jeongeun-ax" target="_blank">github.com/jeongeun-ax</a></p>
+        </section></article>
+            </div>
+        </contact>
+
+        <footer></footer>
+    </div>
+</body>
+</html>
